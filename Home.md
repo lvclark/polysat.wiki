@@ -1,0 +1,17 @@
+polysat is an R package for polyploid microsatellite analysis in ecological genetics. Version 1.4-1 is on CRAN as of August 2015.  The development version is here on GitHub.
+
+Version 1.4 introduces some major new functionality for allopolyploids and other organisms in which one microsatellite marker produces alleles from two or more independently segregating isoloci. If you think you have found a bug, please feel free to let me know about it! If I fix the bug but am not immediately ready to release a new version of polysat, I will send you the corrected source code so that you can proceed with your analysis in the meantime.
+
+# What polysat does
+
+* Assumes allele copy number ambiguity in partial heterozygotes.
+* Handles data of any ploidy, including mixed ploidy samples.
+* Stores genotype data in a simple format that can be easily manipulated to exclude or add samples and loci.
+* Imports and exports data in [ABI GeneMapper](http://www.appliedbiosystems.com/genemapper) Genotypes Table, [GenoDive](http://www.bentleydrummer.nl/software/software/GenoDive.html), [Structure](http://pritch.bsd.uchicago.edu/structure.html), [SPAGeDi](http://ebe.ulb.ac.be/ebe/Software.html), [ATetra](http://www.vub.ac.be/APNA/ATetra.html), Tetrasat/[Tetra](http://ecology.bnu.edu.cn/zhangdy/TETRA/TETRA.htm), [POPDIST](http://gbi.agrsci.dk/~bernt/popgen/), and binary presence/absence formats. Import is also available for STRand format, and export is available for adegenet presence/absence format.
+* Calculates pairwise distances between individuals using a stepwise mutation model or infinite alleles model.
+* Calculates Shannon and Simpson indexes of genotype diversity, and can calculate a confidence interval for the Simpson index. Counts alleles for measures of allelic diversity.
+* Counts alleles to assist user in estimating ploidy.
+* Estimates allele frequencies in autopolyploids using either an iterative or non-iterative algorithm. Calculates pairwise FST based on these estimates. Mixed ploidy population size is measured in genomes rather than individuals.
+* Exports allele frequencies in SPAGeDi and [adegenet](http://adegenet.r-forge.r-project.org/) formats.
+* Splits markers into multiple isoloci based on the distribution of genotypes in the population.
+* Easily extensible; ordinary users can write new functions to interface with the package.
