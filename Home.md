@@ -4,7 +4,7 @@ Version 1.4 introduces some major new functionality for allopolyploids and other
 
 If you are getting errors or having other problems with polysat, you can contact me and I will try to help you out.  Please send your R script and dataset so that I can reproduce the error.  I can be contacted at lvclark AT illinois DOT edu.
 
-Tutorials for polysat are available in the [inst/doc](https://github.com/lvclark/polysat/tree/master/inst/doc) directory of the package (which is the doc directory of your polysat installation, if you have polysat on your computer).
+**Tutorials** for polysat are available in the [inst/doc](https://github.com/lvclark/polysat/tree/master/inst/doc) directory of the package (which is the doc directory of your polysat installation, if you have polysat on your computer).  All functions are also documented in the [reference manual](https://sites.google.com/site/lindsayvclarkgenetics/home/files/polysat%201-4-1%20reference%20manual.pdf).
 
 
 # What polysat does
