@@ -81,4 +81,36 @@ The R package `ape` works well for making neighbor-joining trees, and I have got
 
 **Can I generate bootstrap values for the neighbor joining tree produced by ape using a distance matrix from polysat?**
 
-The answer is yes if you are willing to do a lot of fancy coding, but no if you want to do something straightforward using existing functions.
+Here is an example using data installed with polysat.
+
+    load("D:\\Program Files\\R-3.2.0\\library\\polysat\\data\\testgenotypes.RData")
+    library(polysat)
+    library(ape)
+
+    summary(testgenotypes)
+
+    # get a distance matrix for each locus
+    mydist <- meandistance.matrix(testgenotypes, all.distances=TRUE)
+    # get the tree when each locus is used once
+    consensustree <- nj(mydist[[2]])
+
+    # make a list to hold 100 neighbor-joining trees
+    mytrees <- list()
+    length(mytrees) <- 100
+
+    # bootstrap the mean distance matrix 100 times and make an NJ tree each time
+    for(i in 1:100){
+      # bootstrap the index of loci to use (sample with replacement)
+      theseloci <- sample(length(Loci(testgenotypes)), replace=TRUE)
+      # recalculate genetic distances
+      thesedist <- meandist.from.array(mydist[[1]][theseloci,,])
+      # calculate tree
+      mytrees[[i]] <- njs(thesedist)
+    }
+
+    # get bootstrap values from the list of trees
+    myboot <- prop.clades(consensustree, part = prop.part(mytrees, check.labels=FALSE))
+
+    # print the bootstrap values onto the tree
+    plot(consensustree)
+    nodelabels(text=myboot)
