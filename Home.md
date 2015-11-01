@@ -2,7 +2,7 @@ polysat is an R package for polyploid microsatellite analysis in ecological gene
 
 Version 1.4 introduces some major new functionality for allopolyploids and other organisms in which one microsatellite marker produces alleles from two or more independently segregating isoloci. If you think you have found a bug, please feel free to let me know about it! If I fix the bug but am not immediately ready to release a new version of polysat, I will send you the corrected source code so that you can proceed with your analysis in the meantime.
 
-If you are getting errors or having other problems with polysat that you don't know how to fix, you can contact me and I will try to help you out.  Please send your R script and dataset so that I can reproduce the error.  I can be contacted at lvclark AT illinois DOT edu.
+If you are getting errors or having other problems with polysat, you can contact me and I will try to help you out.  Please send your R script and dataset so that I can reproduce the error.  I can be contacted at lvclark AT illinois DOT edu.
 
 Tutorials for polysat are available in the [inst/doc](https://github.com/lvclark/polysat/tree/master/inst/doc) directory of the package (which is the doc directory of your polysat installation, if you have polysat on your computer).
 
