@@ -92,7 +92,7 @@ Here is an example using data installed with polysat.
     # get a distance matrix for each locus
     mydist <- meandistance.matrix(testgenotypes, all.distances=TRUE)
     # get the tree when each locus is used once
-    consensustree <- nj(mydist[[2]])
+    consensustree <- njs(mydist[[2]])
 
     # make a list to hold 100 neighbor-joining trees
     mytrees <- list()
