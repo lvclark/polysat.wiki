@@ -1,4 +1,4 @@
-polysat is an R package for polyploid microsatellite analysis in ecological genetics. Version 1.7-2 is on CRAN as of August 2017.  The development version is here on GitHub.
+polysat is an R package for polyploid microsatellite analysis in ecological genetics. Version 1.7-3 is on CRAN as of June 2018.  The development version is here on GitHub.
 
 Version 1.4 introduced some major new functionality for allopolyploids and other organisms in which one microsatellite marker produces alleles from two or more independently segregating isoloci. If you think you have found a bug, please feel free to let me know about it! If I fix the bug but am not immediately ready to release a new version of polysat, I will send you the corrected source code so that you can proceed with your analysis in the meantime.
 
